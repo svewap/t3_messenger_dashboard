@@ -14,11 +14,10 @@
     }
   ],
   "require": {
-    "php": "^8.1",
-    "typo3/cms-core": "^12.4",
-    "typo3/cms-extbase": "^12.4",
-    "typo3/cms-dashboard": "^12.4",
-    "ssch/t3-messenger": "^2.0",
+    "php": "^8.4",
+    "typo3/cms-core": "^13.4",
+    "typo3/cms-extbase": "^13.4",
+    "typo3/cms-dashboard": "^13.4",
     "ext-json": "*"
   },
   "require-dev": {
@@ -34,9 +33,6 @@
     "typo3/minimal": "^12.4",
     "typo3/cms-lowlevel": "^12.4",
     "rector/rector": "^1.0.3"
-  },
-  "replace": {
-    "typo3-ter/t3-messenger-dashboard": "self.version"
   },
   "autoload": {
     "psr-4": {
@@ -83,9 +79,6 @@
     ]
   },
   "extra": {
-    "branch-alias": {
-      "dev-main": "2.0.x-dev"
-    },
     "typo3/cms": {
       "extension-key": "t3_messenger_dashboard",
       "web-dir": ".Build/Web"
